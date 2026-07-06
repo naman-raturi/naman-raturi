@@ -49,6 +49,7 @@ A/B Testing · Metric Design · ETL Pipelines
 
 | Project | What it is |
 |---|---|
+| 🗂️ **Semantic Layer Centralisation** | Centralised metric definitions across platforms and onboarded them into Data Studio as the single semantic layer for consistent reporting |
 | 🤖 **NL-to-Data Slack Bot** | LLM-powered internal tool using OpenAI APIs stakeholders query product data in plain English |
 | 🛒 **Merchandising Attribution Model** | Event-level user journey model mapping CRM, cross-sell, and super app entry points through to order completion |
 | 🔔 **Real-time Store Downtime Alerting** | Slack-based alerting system that cut store downtime by 30% WOW & gives dark store downtime visibility across org. |
