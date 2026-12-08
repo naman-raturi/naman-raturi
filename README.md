@@ -13,7 +13,7 @@ flowchart LR
     A["NIT Jalandhar<br/>Mech. Engineering<br/>2018–22"] --> B["Reliance<br/><b>Manager</b><br/>Predictive modeling<br/>2022–23"]
     B --> C["OYO International<br/><b>Business Analyst</b><br/>Growth analytics<br/>2023–24"]
     C --> D["Myntra<br/><b>Data Analyst</b><br/>Revenue & pricing analytics<br/>2024–25"]
-    D --> E["Careem<br/><b>Senior Product Analyst</b><br/>Merchandising & clickstream analytics<br/>2025–now"]
+    D --> E["Careem<br/><b>Product Analyst</b><br/>Merchandising & clickstream analytics<br/>2025–now"]
 ```
 
 ---
@@ -67,6 +67,12 @@ Automated monitoring with Slack alerts for inactive stores, giving the whole org
 **Test.** Built segment-level funnels across 20 categories and 700K+ styles, then ran an experiment that targeted coupons only at low-conversion segments instead of all users.
 
 **Result.** Coupon burn fell 40%: every ₹100 spent on coupons became ₹60.
+
+### 📈 Revenue & margin planning · Myntra
+
+Owned revenue and margin planning in the central revenue team. Built planning models from historical numbers, trends and growth targets; set up tracking of actuals against plan; and worked with category, finance and business teams to get plans approved.
+
+**Impact.** Moving planning onto a data-backed model cut forecast error (MAPE) at platform level from 8% to 3%.
 
 ---
 
