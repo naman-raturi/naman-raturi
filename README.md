@@ -1,84 +1,93 @@
 ![banner](banner1.jpg)
-# Hello Hello , I'm Naman 👋
 
-Product & Growth Analyst at **Careem** (an Uber company), working across Q-Commerce merchandising and growth analytics.
+# Hi, I'm Naman 👋
 
-I didn't start in data. I am a Mechanical Engineer by degree  from NIT Jalandhar (2018–2022),  which taught me to think in systems, break down failure modes, and ask why before how. I pivoted into analytics after college and haven't looked back.
+**Product Analyst & Analytics Engineer** · Product & Growth Analytics at **Careem** (an Uber company)
 
-Over the last 4 years, I've worked at **Careem**, **Myntra**, **OYO International**, and **Reliance**  across q-commerce, fashion e-commerce, hospitality, and manufacturing,  building everything from experimentation frameworks and attribution models to LLM-powered internal tools.
+I build the data layer and the AI tooling that product teams self-serve from: attribution models, semantic layers, experiments and LLM agents that answer metric questions in plain English.
 
-Right now, I'm most excited about applying **AI and LLMs to analytics workflows**,  moving from dashboards that answer questions to agents that ask them.
+4+ years in analytics, after a Mechanical Engineering degree that taught me to think in systems and failure modes before I ever wrote SQL.
+
+```mermaid
+flowchart LR
+    A["NIT Jalandhar<br/>Mech. Engineering<br/>2018–22"] --> B["Reliance<br/><b>Manager</b><br/>Predictive modeling<br/>2022–23"]
+    B --> C["OYO International<br/><b>Business Analyst</b><br/>Growth analytics<br/>2023–24"]
+    C --> D["Myntra<br/><b>Data Analyst</b><br/>Revenue & pricing analytics<br/>2024–25"]
+    D --> E["Careem<br/><b>Senior Product Analyst</b><br/>Merchandising & clickstream analytics<br/>2025–now"]
+```
 
 ---
-## What excites me about analytics
 
-Statistics is taught as theory:  distributions, significance levels, confidence intervals.  
-What excites me is when that theory becomes the reason a business/product decision gets made or reversed.
+## Selected work
 
-A/B test that kills a feature everyone loved. A funnel dropoff that rewrites a roadmap.  
-Conversion data that overrules a gut call in a room full of opinions.
+### 🛒 Hierarchical attribution for in-app merchandising · Careem
 
-That gap between a formula in a textbook and a decision in a business is exactly where I want to work.
----
-## What I do
+**Problem.** In the grocery app a product sits inside a sub-page, which sits inside a category, which sits on the home page. Raw clickstream gives an add-to-basket (A2B) only to the last screen it happened on, so the home-page banners and categories that brought the user there got no credit.
 
-**Product & Growth Analytics**  
-Defining metrics, owning experimentation end-to-end (design → execution → reporting), and building frameworks that tie product changes to business outcomes.
+**What I built.** A session-level, item-level attribution model that uses tap events to rebuild each user's path and gives full A2B credit to every parent asset in the chain, not just the last click. Rolled out across the whole grocery app.
 
-**Merchandising Analytics**  
-Full funnel analysis from impression to order conversion rates, A2B attribution, incrementality measurement, and campaign ROI visibility.
+```mermaid
+flowchart LR
+    H[Home page asset] -->|tap| C[Category] -->|tap| S[Sub-page] -->|tap| P[Product: ice cream]
+    P -. add to basket .-> A((A2B))
+    A -. credit .-> S
+    A -. credit .-> C
+    A -. credit .-> H
+```
 
-**LLM powered Analytics Tools**  
-Built a Slack bot using OpenAI APIs that lets non-technical stakeholders query product and growth data in natural language, cutting ad-hoc requests significantly.
+**Impact.** Became the base layer for all merchandising analysis and dashboards, giving Product Ops visibility into every asset's full journey and cutting manual reporting effort by about 80%.
 
-**Attribution & Funnel Modeling**  
-Event-level user journey models to identify drop-offs, conversion drivers, and dead ends in product funnels.
+### 🧱 Semantic layer migration for merchandising · Careem
+
+**Problem.** The same metric meant different things on different dashboards, and AI tools had no reliable definitions to query against.
+
+**What I did.** Led the merchandising migration end to end:
+
+```mermaid
+flowchart LR
+    D[Centralised metric definitions] --> T[dbt models] --> CB[Cube semantic layer in Data Studio]
+    CB --> L[Looker dashboards]
+    CB --> AI[Org-wide AI / LLM tools]
+```
+
+**Impact.** One source of truth for merchandising metrics, and the same governed layer now grounds the company's LLM tools, so the AI and the dashboards return the same numbers.
+
+### 🤖 Agentic data assistant · Careem
+
+An internal AI agent, built on Super Agent, that lets PMs, merchant and growth teams ask product questions in plain English. Instead of a single prompt-to-SQL call, it runs an agentic workflow: understand the question, pick the right metrics from the semantic layer, query, check the result, then answer. Grounding it in the semantic layer keeps its numbers consistent with the dashboards. Cut ad-hoc data requests by about 80%.
+
+### 🔔 Real-time dark-store downtime alerts · Careem
+
+Automated monitoring with Slack alerts for inactive stores, giving the whole org visibility into dark-store downtime. Cut inactive-store downtime by 30% week over week.
+
+### 💸 Targeted coupon experiment · Myntra
+
+**Hypothesis.** Giving coupons to every user wastes spend on people who would convert anyway.
+
+**Test.** Built segment-level funnels across 20 categories and 700K+ styles, then ran an experiment that targeted coupons only at low-conversion segments instead of all users.
+
+**Result.** Coupon burn fell 40%: every ₹100 spent on coupons became ₹60.
 
 ---
 
 ## Stack
 
 ```
-SQL · Python · Tableau · Looker · Amplitude
-A/B Testing · Metric Design · ETL Pipelines
+SQL · Python · dbt · Cube · Looker · Amplitude
+A/B testing · Attribution · Funnel & cohort analysis · Metric design
+Agentic workflows · AI agents grounded in a semantic layer
 ```
-
----
-
-## Featured Work
-
-| Project | What it is |
-|---|---|
-| 🗂️ **Semantic Layer Centralisation** | Centralised metric definitions across platforms and onboarded them into Data Studio as the single semantic layer for consistent reporting |
-| 🤖 **NL-to-Data Slack Bot** | LLM-powered internal tool using OpenAI APIs stakeholders query product data in plain English |
-| 🛒 **Merchandising Attribution Model** | Event-level user journey model mapping CRM, cross-sell, and super app entry points through to order completion |
-| 🔔 **Real-time Store Downtime Alerting** | Slack-based alerting system that cut store downtime by 30% WOW & gives dark store downtime visibility across org. |
-| 🧪 **New User Segmentation A/B Framework** | End-to-end experiment design, execution, and tracking for new user cohort initiatives at Careem |
-| 💸 **Coupon Optimization System** | Scalable input-output ROI model across 700K+ styles to identify low-performing segments and improve budget efficiency |
-
----
 
 ## Currently exploring
 
-- Data agents and agentic analytics workflows
+- Agentic analytics: agents that notice a metric moving and explain why
 - Incrementality testing and causal inference for merchandising
-
----
 
 ## Beyond the data
 
-**⚽ Football**  
- Right Winger. Still find a game whenever I can.
-
-**🏍️ The Long Way Round**  
-Biking. The bike isn't just transport; it's the reason to leave.
-
-**🏔️ Mountains over everything**  
-From Uttarakhand, so this isn't a preference;  it's upbringing &  it's  by default. If there's an option between the hills and anywhere else, the hills win. Every time.
+⚽ Right winger, still finding a game whenever I can · 🏍️ Long rides, because the bike is the reason to leave · 🏔️ From Uttarakhand, so the hills win every time
 
 ---
-
-## Let's connect
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/naman-raturi/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:namanraturi107@gmail.com)
