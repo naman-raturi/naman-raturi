@@ -85,7 +85,7 @@ Agentic workflows · AI agents grounded in a semantic layer
 
 ## Beyond the data
 
-⚽ Right winger, still finding a game whenever I can·
+⚽ Right winger, still finding a game whenever I can·/n
 🏍️ Long rides, because the bike is the reason to leave·
 🏔️ From Uttarakhand, so the hills win every time.
 
